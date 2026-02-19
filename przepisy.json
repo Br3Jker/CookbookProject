@@ -1,0 +1,857 @@
+﻿[
+    {
+        "Kategoria":  "Mięsne",
+        "Tytul":  "Klasyczny Gulasz Wołowy",
+        "Opis":  "Aromatyczny i sycący gulasz z miękką wołowiną w gęstym sosie.",
+        "SposobPrzygotowania":  "1. Wołowinę pokrój w kostkę i podsmaż na oleju na złoty kolor.\n2. Dodaj posiekaną cebulę i czosnek, smaż jeszcze chwilę.\n3. Zalej bulionem, dodaj przyprawy i duś pod przykryciem około 1,5 godziny.\n4. Pod koniec dodaj pokrojoną paprykę i koncentrat pomidorowy.\n5. Gotuj, aż mięso będzie całkowicie miękkie.",
+        "ZdjecieNazwaPliku":  "gulasz_wolowy.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Wołowina",
+                              "Ilosc":  500,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Cebula",
+                              "Ilosc":  2,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Bulion",
+                              "Ilosc":  500,
+                              "Jednostka":  "ml"
+                          },
+                          {
+                              "Nazwa":  "Papryka słodka",
+                              "Ilosc":  1,
+                              "Jednostka":  "łyżka"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Mięsne",
+        "Tytul":  "Kurczak w Sosie Teriyaki",
+        "Opis":  "Soczyste kawałki kurczaka w słodko-słonym azjatyckim sosie.",
+        "SposobPrzygotowania":  "1. Kurczaka pokrój w kostkę i wymieszaj z sosem teriyaki.\n2. Odstaw do lodówki na 30 minut.\n3. Smaż na dużym ogniu przez około 8 minut.\n4. Posyp ziarnami sezamu przed podaniem.",
+        "ZdjecieNazwaPliku":  "kurczak_teriyaki.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Pierś z kurczaka",
+                              "Ilosc":  400,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Sos teriyaki",
+                              "Ilosc":  100,
+                              "Jednostka":  "ml"
+                          },
+                          {
+                              "Nazwa":  "Sezam",
+                              "Ilosc":  1,
+                              "Jednostka":  "łyżka"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Mięsne",
+        "Tytul":  "Kotlety Schabowe",
+        "Opis":  "Tradycyjny polski obiad w chrupiącej panierce.",
+        "SposobPrzygotowania":  "1. Schab rozbij tłuczkiem, oprósz solą i pieprzem.\n2. Obtocz w mące, roztrzepanym jajku, a na koniec w bułce tartej.\n3. Smaż na smalcu lub oleju na złoty kolor z obu stron.",
+        "ZdjecieNazwaPliku":  "schabowy.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Schab",
+                              "Ilosc":  4,
+                              "Jednostka":  "plastry"
+                          },
+                          {
+                              "Nazwa":  "Jajko",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Bułka tarta",
+                              "Ilosc":  100,
+                              "Jednostka":  "g"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Mięsne",
+        "Tytul":  "Pulpety w Sosie Pomidorowym",
+        "Opis":  "Delikatne klopsiki z mielonego mięsa w domowym sosie.",
+        "SposobPrzygotowania":  "1. Mięso wymieszaj z jajkiem i namoczoną bułką, uformuj kulki.\n2. Podsmaż pulpety na patelni.\n3. Dodaj przecier pomidorowy i zioła, gotuj 15 minut.",
+        "ZdjecieNazwaPliku":  "pulpety_pomidorowe.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Mięso mielone",
+                              "Ilosc":  500,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Przecier pomidorowy",
+                              "Ilosc":  400,
+                              "Jednostka":  "ml"
+                          },
+                          {
+                              "Nazwa":  "Jajko",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Mięsne",
+        "Tytul":  "Pieczone Udka Kurczaka",
+        "Opis":  "Chrupiąca skórka i soczyste wnętrze dzięki ziołowej marynacie.",
+        "SposobPrzygotowania":  "1. Udka natrzyj czosnkiem, majerankiem i oliwą.\n2. Piecz w piekarniku nagrzanym do 180°C przez 50-60 minut.",
+        "ZdjecieNazwaPliku":  "udka_pieczone.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Udka kurczaka",
+                              "Ilosc":  4,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Czosnek",
+                              "Ilosc":  3,
+                              "Jednostka":  "ząbki"
+                          },
+                          {
+                              "Nazwa":  "Oliwa",
+                              "Ilosc":  2,
+                              "Jednostka":  "łyżki"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Rybne",
+        "Tytul":  "Łosoś Pieczony z Cytryną",
+        "Opis":  "Szybka i zdrowa ryba z nutą świeżości.",
+        "SposobPrzygotowania":  "1. Filet ułóż na papierze do pieczenia.\n2. Nałóż plastry cytryny i posyp koperkiem.\n3. Piecz 15 minut w 200°C.",
+        "ZdjecieNazwaPliku":  "losos_pieczony.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Filet z łososia",
+                              "Ilosc":  300,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Cytryna",
+                              "Ilosc":  0.5,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Koperek",
+                              "Ilosc":  1,
+                              "Jednostka":  "pęczek"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Rybne",
+        "Tytul":  "Dorsz w Panierce Panko",
+        "Opis":  "Bardzo chrupiąca biała ryba idealna na szybki lunch.",
+        "SposobPrzygotowania":  "1. Dorsza osusz i przypraw.\n2. Obtocz w jajku i panierce panko.\n3. Smaż na złoty kolor.",
+        "ZdjecieNazwaPliku":  "dorsz_panko.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Polędwica z dorsza",
+                              "Ilosc":  400,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Panko",
+                              "Ilosc":  100,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Masło klarowane",
+                              "Ilosc":  2,
+                              "Jednostka":  "łyżki"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Rybne",
+        "Tytul":  "Makaron z Tuńczykiem",
+        "Opis":  "Błyskawiczne danie z puszki, które smakuje wykwintnie.",
+        "SposobPrzygotowania":  "1. Ugotuj makaron.\n2. Na patelni podsmaż czosnek i chili, dodaj tuńczyka i oliwki.\n3. Wymieszaj z makaronem i natką pietruszki.",
+        "ZdjecieNazwaPliku":  "makaron_tunczyk.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Makaron spaghetti",
+                              "Ilosc":  200,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Tuńczyk w sosie własnym",
+                              "Ilosc":  1,
+                              "Jednostka":  "puszka"
+                          },
+                          {
+                              "Nazwa":  "Czosnek",
+                              "Ilosc":  2,
+                              "Jednostka":  "ząbki"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Rybne",
+        "Tytul":  "Pstrąg z Masłem Czosnkowym",
+        "Opis":  "Cała ryba pieczona z aromatycznym masłem.",
+        "SposobPrzygotowania":  "1. Do środka pstrąga włóż masło wymieszane z czosnkiem.\n2. Zawiń w folię i piecz 25 minut.",
+        "ZdjecieNazwaPliku":  "pstrag_maslo.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Pstrąg patroszony",
+                              "Ilosc":  2,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Masło",
+                              "Ilosc":  50,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Czosnek",
+                              "Ilosc":  2,
+                              "Jednostka":  "ząbki"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Rybne",
+        "Tytul":  "Sałatka z Wędzonym Pstrągiem",
+        "Opis":  "Lekka sałatka z rybą wędzoną na gorąco.",
+        "SposobPrzygotowania":  "1. Rybę podziel na mniejsze kawałki.\n2. Wymieszaj z miksem sałat, rzodkiewką i ogórkiem.\n3. Polej sosem miodowo-musztardowym.",
+        "ZdjecieNazwaPliku":  "salatka_pstrag.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Pstrąg wędzony",
+                              "Ilosc":  150,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Miks sałat",
+                              "Ilosc":  1,
+                              "Jednostka":  "opakowanie"
+                          },
+                          {
+                              "Nazwa":  "Musztarda",
+                              "Ilosc":  1,
+                              "Jednostka":  "łyżeczka"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Kanapki",
+        "Tytul":  "Kanapka BLT",
+        "Opis":  "Klasyk z bekonem, sałatą i pomidorem.",
+        "SposobPrzygotowania":  "1. Bekon usmaż na chrupko.\n2. Chleb stostuj i posmaruj majonezem.\n3. Ułóż warstwy: sałata, pomidor, bekon.",
+        "ZdjecieNazwaPliku":  "kanapka_blt.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Chleb tostowy",
+                              "Ilosc":  2,
+                              "Jednostka":  "kromki"
+                          },
+                          {
+                              "Nazwa":  "Bekon",
+                              "Ilosc":  3,
+                              "Jednostka":  "plastry"
+                          },
+                          {
+                              "Nazwa":  "Pomidor",
+                              "Ilosc":  2,
+                              "Jednostka":  "plastry"
+                          },
+                          {
+                              "Nazwa":  "Majonez",
+                              "Ilosc":  1,
+                              "Jednostka":  "łyżka"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Kanapki",
+        "Tytul":  "Bajgiel z Łososiem i Serkiem",
+        "Opis":  "Eleganckie śniadanie w nowojorskim stylu.",
+        "SposobPrzygotowania":  "1. Bajgla przekrój i opiecz.\n2. Posmaruj grubo serkiem śmietankowym.\n3. Ułóż łososia i kapary.",
+        "ZdjecieNazwaPliku":  "bajgiel_losos.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Bajgiel",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Serek puszysty",
+                              "Ilosc":  30,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Łosoś wędzony",
+                              "Ilosc":  50,
+                              "Jednostka":  "g"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Kanapki",
+        "Tytul":  "Grzanki z Awokado",
+        "Opis":  "Modne i zdrowe śniadanie pełne dobrych tłuszczy.",
+        "SposobPrzygotowania":  "1. Awokado rozgnieć widelcem z sokiem z cytryny.\n2. Nałóż na podpieczony chleb.\n3. Posyp płatkami chili i połóż jajko w koszulce.",
+        "ZdjecieNazwaPliku":  "grzanka_awokado.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Chleb żytni",
+                              "Ilosc":  2,
+                              "Jednostka":  "kromki"
+                          },
+                          {
+                              "Nazwa":  "Awokado",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Jajko",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Kanapki",
+        "Tytul":  "Klubowa Kanapka",
+        "Opis":  "Wielowarstwowa kanapka z kurczakiem i szynką.",
+        "SposobPrzygotowania":  "1. Użyj 3 kromek chleba.\n2. Przekładaj mięsem, serem, jajkiem sadzonym i warzywami.\n3. Przebij wykałaczkami i przekrój na trójkąty.",
+        "ZdjecieNazwaPliku":  "club_sandwich.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Chleb tostowy",
+                              "Ilosc":  3,
+                              "Jednostka":  "kromki"
+                          },
+                          {
+                              "Nazwa":  "Pierś z kurczaka",
+                              "Ilosc":  100,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Ser żółty",
+                              "Ilosc":  2,
+                              "Jednostka":  "plastry"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Kanapki",
+        "Tytul":  "Bruschetta z Pomidorami",
+        "Opis":  "Włoska przystawka z czosnkową nutą.",
+        "SposobPrzygotowania":  "1. Bagietkę pokrój, polej oliwą i zgrilluj.\n2. Pomidory pokrój w kostkę i wymieszaj z bazylią.\n3. Nałóż na pieczywo.",
+        "ZdjecieNazwaPliku":  "bruschetta.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Bagietka",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Pomidory",
+                              "Ilosc":  2,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Bazylia świeża",
+                              "Ilosc":  1,
+                              "Jednostka":  "garść"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Zupy",
+        "Tytul":  "Zupa Krem z Pomidorów",
+        "Opis":  "Gęsta, aksamitna zupa z pieczonych pomidorów.",
+        "SposobPrzygotowania":  "1. Pomidory upiecz z czosnkiem.\n2. Zmiksuj z bulionem i bazylią.\n3. Podawaj z kleksem śmietany.",
+        "ZdjecieNazwaPliku":  "krem_pomidorowy.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Pomidory",
+                              "Ilosc":  1,
+                              "Jednostka":  "kg"
+                          },
+                          {
+                              "Nazwa":  "Bulion warzywny",
+                              "Ilosc":  500,
+                              "Jednostka":  "ml"
+                          },
+                          {
+                              "Nazwa":  "Cebula",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Zupy",
+        "Tytul":  "Rosół Staropolski",
+        "Opis":  "Królowa polskich zup, klarowna i esencjonalna.",
+        "SposobPrzygotowania":  "1. Mięso zalej zimną wodą, zagotuj i zdejmij szumowiny.\n2. Dodaj warzywa i przyprawy.\n3. Gotuj na małym ogniu przez 3 godziny.",
+        "ZdjecieNazwaPliku":  "rosol.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Kurczak",
+                              "Ilosc":  0.5,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Wołowina z kością",
+                              "Ilosc":  300,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Włoszczyzna",
+                              "Ilosc":  1,
+                              "Jednostka":  "pęczek"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Zupy",
+        "Tytul":  "Zupa Dyniowa",
+        "Opis":  "Rozgrzewający krem z nutą imbiru.",
+        "SposobPrzygotowania":  "1. Dynię i ziemniaki pokrój w kostkę, ugotuj w bulionie.\n2. Dodaj imbir i mleczko kokosowe.\n3. Zblenduj na gładką masę.",
+        "ZdjecieNazwaPliku":  "zupa_dyniowa.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Dynia hokkaido",
+                              "Ilosc":  800,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Mleczko kokosowe",
+                              "Ilosc":  200,
+                              "Jednostka":  "ml"
+                          },
+                          {
+                              "Nazwa":  "Imbir świeży",
+                              "Ilosc":  2,
+                              "Jednostka":  "cm"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Zupy",
+        "Tytul":  "Barszcz Czerwony",
+        "Opis":  "Czysty barszcz o głębokim rubinowym kolorze.",
+        "SposobPrzygotowania":  "1. Buraki ugotuj w bulionie z jabłkiem.\n2. Dopraw zakwasem, octem i majerankiem.\n3. Przecedź i podawaj z uszkami.",
+        "ZdjecieNazwaPliku":  "barszcz_czerwony.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Buraki",
+                              "Ilosc":  1,
+                              "Jednostka":  "kg"
+                          },
+                          {
+                              "Nazwa":  "Jabłko",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Zakwas buraczany",
+                              "Ilosc":  250,
+                              "Jednostka":  "ml"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Zupy",
+        "Tytul":  "Zupa Ogórkowa",
+        "Opis":  "Kwaśna i domowa zupa z tartych ogórków kiszonych.",
+        "SposobPrzygotowania":  "1. Ugotuj wywar mięsny z warzywami i ziemniakami.\n2. Dodaj starte ogórki podsmażone na maśle.\n3. Zabiel śmietaną.",
+        "ZdjecieNazwaPliku":  "ogorkowa.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Ogórki kiszone",
+                              "Ilosc":  5,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Ziemniaki",
+                              "Ilosc":  4,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Śmietana 18%",
+                              "Ilosc":  100,
+                              "Jednostka":  "ml"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Wege",
+        "Tytul":  "Curry z Ciecierzycy",
+        "Opis":  "Orientalne i sycące danie roślinne.",
+        "SposobPrzygotowania":  "1. Podsmaż cebulę i pastę curry.\n2. Dodaj ciecierzycę, pomidory z puszki i mleczko kokosowe.\n3. Gotuj 20 minut, podawaj z ryżem.",
+        "ZdjecieNazwaPliku":  "curry_ciecierzyca.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Ciecierzyca (puszka)",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Mleczko kokosowe",
+                              "Ilosc":  400,
+                              "Jednostka":  "ml"
+                          },
+                          {
+                              "Nazwa":  "Pasta curry",
+                              "Ilosc":  2,
+                              "Jednostka":  "łyżki"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Wege",
+        "Tytul":  "Risotto z Zielonym Groszkiem",
+        "Opis":  "Kremowy ryż z dodatkiem świeżych ziół.",
+        "SposobPrzygotowania":  "1. Ryż arborio smaż na maśle, dolewaj bulion porcjami.\n2. Pod koniec dodaj groszek i starty parmezan.\n3. Wymieszaj z masłem dla blasku.",
+        "ZdjecieNazwaPliku":  "risotto_groszek.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Ryż arborio",
+                              "Ilosc":  250,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Groszek zielony",
+                              "Ilosc":  150,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Parmezan",
+                              "Ilosc":  50,
+                              "Jednostka":  "g"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Wege",
+        "Tytul":  "Sałatka Grecka",
+        "Opis":  "Świeże warzywa z oryginalnym serem feta.",
+        "SposobPrzygotowania":  "1. Warzywa pokrój w grubą kostkę.\n2. Dodaj oliwki i ser feta.\n3. Polej oliwą i posyp oregano.",
+        "ZdjecieNazwaPliku":  "salatka_grecka.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Ser feta",
+                              "Ilosc":  200,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Ogórek",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Pomidory",
+                              "Ilosc":  2,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Oliwki czarne",
+                              "Ilosc":  1,
+                              "Jednostka":  "garść"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Wege",
+        "Tytul":  "Placki z Cukinii",
+        "Opis":  "Lekka alternatywa dla placków ziemniaczanych.",
+        "SposobPrzygotowania":  "1. Cukinię zetrzyj, posól i odciśnij z wody.\n2. Wymieszaj z jajkiem, mąką i czosnkiem.\n3. Smaż małe placuszki na złoty kolor.",
+        "ZdjecieNazwaPliku":  "placki_cukinia.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Cukinia",
+                              "Ilosc":  2,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Jajko",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Mąka pszenna",
+                              "Ilosc":  3,
+                              "Jednostka":  "łyżki"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Wege",
+        "Tytul":  "Makaron z Pesto",
+        "Opis":  "Szybkie i klasyczne włoskie danie.",
+        "SposobPrzygotowania":  "1. Ugotuj makaron al dente.\n2. Wymieszaj z zielonym pesto i odrobiną wody z gotowania.\n3. Posyp orzeszkami pinii.",
+        "ZdjecieNazwaPliku":  "makaron_pesto.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Makaron penne",
+                              "Ilosc":  300,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Pesto bazyliowe",
+                              "Ilosc":  100,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Orzeszki pinii",
+                              "Ilosc":  20,
+                              "Jednostka":  "g"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Desery",
+        "Tytul":  "Tiramisu",
+        "Opis":  "Włoski deser kawowy bez pieczenia.",
+        "SposobPrzygotowania":  "1. Żółtka ubij z cukrem i mascarpone.\n2. Biszkopty nasącz w kawie z likierem.\n3. Układaj warstwami i posyp kakao.",
+        "ZdjecieNazwaPliku":  "tiramisu.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Mascarpone",
+                              "Ilosc":  500,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Biszkopty",
+                              "Ilosc":  200,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Kawa mocna",
+                              "Ilosc":  250,
+                              "Jednostka":  "ml"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Desery",
+        "Tytul":  "Szarlotka Sypana",
+        "Opis":  "Najprostsze ciasto z jabłkami na świecie.",
+        "SposobPrzygotowania":  "1. Wymieszaj mąkę, kaszę mannę i cukier.\n2. Jabłka zetrzyj.\n3. Układaj w formie warstwy suche i jabłka, na wierzch daj masło. Piecz 50 min.",
+        "ZdjecieNazwaPliku":  "szarlotka.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Jabłka",
+                              "Ilosc":  1.5,
+                              "Jednostka":  "kg"
+                          },
+                          {
+                              "Nazwa":  "Mąka",
+                              "Ilosc":  1,
+                              "Jednostka":  "szklanka"
+                          },
+                          {
+                              "Nazwa":  "Kasza manna",
+                              "Ilosc":  1,
+                              "Jednostka":  "szklanka"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Desery",
+        "Tytul":  "Mus Czekoladowy",
+        "Opis":  "Lekki i puszysty deser dla fanów czekolady.",
+        "SposobPrzygotowania":  "1. Czekoladę rozpuść w kąpieli wodnej.\n2. Wymieszaj z ubitymi białkami.\n3. Schładzaj w lodówce przez 3 godziny.",
+        "ZdjecieNazwaPliku":  "mus_czekoladowy.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Czekolada gorzka",
+                              "Ilosc":  200,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Jajka",
+                              "Ilosc":  3,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Cukier puder",
+                              "Ilosc":  2,
+                              "Jednostka":  "łyżki"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Desery",
+        "Tytul":  "Panna Cotta",
+        "Opis":  "Śmietankowy deser z sosem malinowym.",
+        "SposobPrzygotowania":  "1. Śmietankę zagotuj z cukrem i wanilią.\n2. Dodaj żelatynę i wymieszaj.\n3. Wlej do foremek i odstaw do stężenia.",
+        "ZdjecieNazwaPliku":  "panna_cotta.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Śmietanka 30%",
+                              "Ilosc":  400,
+                              "Jednostka":  "ml"
+                          },
+                          {
+                              "Nazwa":  "Żelatyna",
+                              "Ilosc":  2,
+                              "Jednostka":  "łyżeczki"
+                          },
+                          {
+                              "Nazwa":  "Maliny",
+                              "Ilosc":  100,
+                              "Jednostka":  "g"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Desery",
+        "Tytul":  "Brownie",
+        "Opis":  "Mocno czekoladowe, wilgotne ciasto.",
+        "SposobPrzygotowania":  "1. Rozpuść masło z czekoladą.\n2. Dodaj cukier, jajka i mąkę.\n3. Piecz 20 minut w 180°C - nie dłużej!",
+        "ZdjecieNazwaPliku":  "brownie.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Czekolada",
+                              "Ilosc":  200,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Masło",
+                              "Ilosc":  150,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Mąka",
+                              "Ilosc":  100,
+                              "Jednostka":  "g"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Z grzybów",
+        "Tytul":  "Zupa Grzybowa z Podgrzybków",
+        "Opis":  "Leśny aromat zamknięty w talerzu gorącej zupy.",
+        "SposobPrzygotowania":  "1. Grzyby oczyść i pokrój, podsmaż z cebulą na maśle.\n2. Dodaj wywar i ziemniaki, gotuj do miękkości.\n3. Zabiel śmietaną i posyp natką.",
+        "ZdjecieNazwaPliku":  "zupa_grzybowa.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Podgrzybki świeże",
+                              "Ilosc":  500,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Bulion",
+                              "Ilosc":  1.5,
+                              "Jednostka":  "l"
+                          },
+                          {
+                              "Nazwa":  "Śmietana 30%",
+                              "Ilosc":  100,
+                              "Jednostka":  "ml"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Z grzybów",
+        "Tytul":  "Risotto z Kurkami",
+        "Opis":  "Sezonowe danie z najsmaczniejszymi polskimi grzybami.",
+        "SposobPrzygotowania":  "1. Kurki podsmaż krótko na maśle.\n2. Przygotuj klasyczne risotto, pod koniec dodając grzyby.\n3. Dopraw świeżo mielonym pieprzem.",
+        "ZdjecieNazwaPliku":  "risotto_kurki.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Kurki",
+                              "Ilosc":  200,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Ryż do risotto",
+                              "Ilosc":  200,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Białe wino",
+                              "Ilosc":  100,
+                              "Jednostka":  "ml"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Z grzybów",
+        "Tytul":  "Sos Pieczarkowy",
+        "Opis":  "Uniwersalny sos do mięs, kopytek lub makaronu.",
+        "SposobPrzygotowania":  "1. Pieczarki pokrój w plastry i odparuj na patelni.\n2. Dodaj cebulę i masło, smaż chwilę.\n3. Wlej śmietankę i zredukuj sos.",
+        "ZdjecieNazwaPliku":  "sos_pieczarkowy.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Pieczarki",
+                              "Ilosc":  400,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Śmietanka 30%",
+                              "Ilosc":  200,
+                              "Jednostka":  "ml"
+                          },
+                          {
+                              "Nazwa":  "Cebula",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Z grzybów",
+        "Tytul":  "Grzyby Smażone z Jajkiem",
+        "Opis":  "Szybka kolacja prosto z lasu.",
+        "SposobPrzygotowania":  "1. Grzyby podsmaż z cebulą na złoty kolor.\n2. Wbij jajka i smaż, aż się zetną.\n3. Podawaj ze świeżym chlebem.",
+        "ZdjecieNazwaPliku":  "jajecznica_grzyby.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Grzyby leśne",
+                              "Ilosc":  300,
+                              "Jednostka":  "g"
+                          },
+                          {
+                              "Nazwa":  "Jajka",
+                              "Ilosc":  3,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Masło",
+                              "Ilosc":  1,
+                              "Jednostka":  "łyżka"
+                          }
+                      ]
+    },
+    {
+        "Kategoria":  "Z grzybów",
+        "Tytul":  "Kania Smażona w Panierce",
+        "Opis":  "Grzybowy kotlet, który smakiem przypomina schabowego.",
+        "SposobPrzygotowania":  "1. Kapelusze kani oczyść i osusz.\n2. Panieruj w mące, jajku i bułce tartej.\n3. Smaż na maśle na złoty kolor.",
+        "ZdjecieNazwaPliku":  "kania_panierowana.jpg",
+        "Skladniki":  [
+                          {
+                              "Nazwa":  "Kapelusze kani",
+                              "Ilosc":  4,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Jajko",
+                              "Ilosc":  1,
+                              "Jednostka":  "szt"
+                          },
+                          {
+                              "Nazwa":  "Bułka tarta",
+                              "Ilosc":  100,
+                              "Jednostka":  "g"
+                          }
+                      ]
+    }
+]

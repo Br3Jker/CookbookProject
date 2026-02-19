@@ -1,0 +1,33 @@
+<Window x:Class="Cookbook.App.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Logowanie - Smakołyk" Height="750" Width="450" WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/> <!-- Logo/Title -->
+            <RowDefinition Height="*"/>    <!-- Form -->
+            <RowDefinition Height="Auto"/> <!-- Guest -->
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" HorizontalAlignment="Center" Margin="0,10,0,20">
+            <Image Source="pack://application:,,,/assets/logo.png" Height="250" Stretch="Uniform" Margin="0,0,0,10"/>
+            <TextBlock Text="Smakołyk" FontSize="36" FontWeight="Bold" Foreground="#2c3e50" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+            <TextBlock Text="Twoje przepisy w jednym miejscu" FontSize="14" Foreground="Gray" HorizontalAlignment="Center"/>
+        </StackPanel>
+
+        <!-- Login Form -->
+        <StackPanel Grid.Row="1" VerticalAlignment="Center">
+            <TextBlock Text="Nazwa użytkownika:" Margin="0,0,0,5"/>
+            <TextBox x:Name="UsernameBox" Padding="5" Margin="0,0,0,15"/>
+
+            <TextBlock Text="Hasło:" Margin="0,0,0,5"/>
+            <PasswordBox x:Name="PasswordBox" Padding="5" Margin="0,0,0,20"/>
+
+            <Button x:Name="LoginButton" Content="Zaloguj się" Click="LoginButton_Click" Height="35" Margin="0,0,0,10" FontWeight="Bold"/>
+            <Button x:Name="RegisterButton" Content="Zarejestruj nowe konto" Click="RegisterButton_Click" Height="30" Background="Transparent" BorderThickness="0" Foreground="Blue" Cursor="Hand"/>
+        </StackPanel>
+
+        <!-- Guest Option -->
+        <Button Grid.Row="2" Content="Kontynuuj jako Gość" Click="GuestButton_Click" Height="30" Background="LightGray" Margin="0,20,0,0"/>
+    </Grid>
+</Window>

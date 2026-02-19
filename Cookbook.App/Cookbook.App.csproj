@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Cookbook.Data.Recipes\Cookbook.Data.Recipes.csproj" />
+    <ProjectReference Include="..\Cookbook.Data.Users\Cookbook.Data.Users.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="..\assets\**">
+      <Link>assets\%(RecursiveDir)%(Filename)%(Extension)</Link>
+    </Resource>
+    </ItemGroup>
+  
+    <ItemGroup>
+          <Content Include="..\przepisy.json" Link="przepisy.json">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+          </Content>
+          <Content Include="assets\images\**">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+          </Content>
+        </ItemGroup>
+      
+      </Project>

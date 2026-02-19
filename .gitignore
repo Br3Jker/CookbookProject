@@ -1,0 +1,51 @@
+## Visual Studio / .NET
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+*.userprefs
+
+*.obj
+*.pdb
+*.ipch
+*.aps
+*.ncb
+*.opendb
+*.log
+*.tlog
+*.vspscc
+*.vssscc
+*.vshost.*
+_ReSharper*/
+*.ReSharper
+*.resharper
+*.sln.GhostDoc.xml
+*.ldf
+*.mdf
+
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+.vs/
+
+## NuGet
+*.nupkg
+packages/
+
+## Build results
+[Dd]ebug*/
+[Rr]elease*/
+x64/
+x86/
+
+## Others
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+*.sqlite
+*.db
+
